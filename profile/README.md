@@ -2,7 +2,7 @@
 
 **10x your product team. Not your headcount.**
 
-Dialog is an AI research platform for product teams. Its agents mine Reddit and online communities for what your users actually say — pain points, competitor teardowns, market trends — and deliver cited, decision-ready reports in chat, Slack, or Telegram, on demand or on a schedule.
+Dialog is an AI research platform for product teams. Deploy agents that run research, monitor competitors, and surface insights continuously — with persistent memory, 74+ tools, and multi-agent support, no engineering required. Reports arrive cited and decision-ready in chat, Slack, or Telegram, on demand or on a schedule.
 
 **[→ Try Dialog](https://dialog.tools)** &nbsp;·&nbsp; [Documentation](https://docs.dialog.tools) &nbsp;·&nbsp; [Open-source MCP server](https://github.com/dialog-tools/reddit-research-mcp)
 
